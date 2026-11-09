@@ -1,38 +1,38 @@
 {
- "generated": "2026-11-02 17:07 IST",
- "as_of": "2026-11-01",
+ "generated": "2026-11-09 17:30 IST",
+ "as_of": "2026-11-07",
  "app_id": "com.moveinsync.ets",
  "app_name": "MoveInSync (employee app)",
  "classifier": "rules + model",
  "read_and_tagged": 1642,
  "corpus": {
-  "reviews": 24450,
+  "reviews": 24499,
   "first": "2014-03-14",
-  "last": "2026-11-01",
-  "all_apps": 24575
+  "last": "2026-11-07",
+  "all_apps": 24624
  },
  "listing": {
-  "date": "2026-11-02",
+  "date": "2026-11-09",
   "app_id": "com.moveinsync.ets",
   "title": "MoveInSync",
-  "score": 4.6398,
-  "ratings": 115727,
-  "reviews": 23753,
+  "score": 4.6435,
+  "ratings": 116005,
+  "reviews": 23799,
   "histogram": [
-   7424,
-   881,
-   1201,
-   6937,
-   99280
+   7395,
+   859,
+   1159,
+   6877,
+   99710
   ],
-  "installs": 3256974,
-  "version": "12.20.0",
-  "one_share": 0.0642,
-  "five_share": 0.8579
+  "installs": 3267840,
+  "version": "12.21.0",
+  "one_share": 0.0638,
+  "five_share": 0.8596
  },
  "flow": {
-  "from": "2026-10-26",
-  "to": "2026-11-02",
+  "from": "2026-11-02",
+  "to": "2026-11-09",
   "valid": false
  },
  "benchmark": [
@@ -40,45 +40,45 @@
    "app_id": "com.moveinsync.ets",
    "name": "MoveInSync (employee app)",
    "ours": true,
-   "score": 4.6398,
-   "ratings": 115727,
-   "one_share": 0.0642,
+   "score": 4.6435,
+   "ratings": 116005,
+   "one_share": 0.0638,
    "histogram": [
-    7424,
-    881,
-    1201,
-    6937,
-    99280
+    7395,
+    859,
+    1159,
+    6877,
+    99710
    ]
   },
   {
    "app_id": "com.moveinsync.driver.lite",
    "name": "MoveInSync Partner - Lite (driver)",
    "ours": true,
-   "score": 4.2451,
-   "ratings": 712,
-   "one_share": 0.1273,
+   "score": 4.28,
+   "ratings": 717,
+   "one_share": 0.1094,
    "histogram": [
-    90,
-    20,
-    27,
-    55,
-    515
+    78,
+    28,
+    28,
+    57,
+    522
    ]
   },
   {
    "app_id": "com.moveinsync.driver.dco",
    "name": "MoveInSync - Driver Partner (onboarding)",
    "ours": true,
-   "score": 3.7241,
-   "ratings": 58,
-   "one_share": 0.2586,
+   "score": 3.7667,
+   "ratings": 60,
+   "one_share": 0.25,
    "histogram": [
     15,
     1,
     3,
     5,
-    34
+    36
    ]
   },
   {
@@ -100,75 +100,75 @@
    "app_id": "in.mtap.iincube.safetrax.commuter",
    "name": "Safetrax Commuter",
    "ours": false,
-   "score": 4.7147,
-   "ratings": 24213,
-   "one_share": 0.0392,
+   "score": 4.7153,
+   "ratings": 24236,
+   "one_share": 0.0389,
    "histogram": [
-    949,
+    942,
     159,
-    319,
-    1988,
-    20792
+    330,
+    1984,
+    20816
    ]
   },
   {
    "app_id": "com.routematic.employee",
    "name": "Routematic",
    "ours": false,
-   "score": 4.3315,
-   "ratings": 35141,
-   "one_share": 0.0775,
+   "score": 4.3356,
+   "ratings": 35215,
+   "one_share": 0.077,
    "histogram": [
-    2724,
-    819,
-    2086,
-    5956,
-    23552
+    2711,
+    778,
+    2104,
+    5999,
+    23617
    ]
   },
   {
    "app_id": "com.ubercab",
    "name": "Uber",
    "ours": false,
-   "score": 4.7288,
-   "ratings": 20308080,
-   "one_share": 0.0365,
+   "score": 4.73,
+   "ratings": 20377756,
+   "one_share": 0.0363,
    "histogram": [
-    741581,
-    156404,
-    338968,
-    1393467,
-    17677644
+    740552,
+    156087,
+    338568,
+    1394712,
+    17747825
    ]
   },
   {
    "app_id": "com.rapido.passenger",
    "name": "Rapido",
    "ours": false,
-   "score": 4.721,
-   "ratings": 5065904,
-   "one_share": 0.038,
+   "score": 4.7245,
+   "ratings": 5107397,
+   "one_share": 0.0372,
    "histogram": [
-    192494,
-    36667,
-    85754,
-    361869,
-    4389113
+    190079,
+    36580,
+    85982,
+    364988,
+    4429763
    ]
   },
   {
    "app_id": "com.olacabs.customer",
    "name": "Ola",
    "ours": false,
-   "score": 4.6131,
-   "ratings": 3553906,
-   "one_share": 0.0581,
+   "score": 4.6125,
+   "ratings": 3556137,
+   "one_share": 0.0583,
    "histogram": [
-    206482,
-    33169,
-    75203,
-    299003,
-    2940043
+    207167,
+    33293,
+    75059,
+    299296,
+    2941317
    ]
   }
  ],
@@ -181,12 +181,12 @@
   {
    "country": "IN",
    "score": 4.64,
-   "reviews": 23753
+   "reviews": 23799
   },
   {
    "country": "PH",
-   "score": 4.55,
-   "reviews": 283
+   "score": 4.56,
+   "reviews": 284
   },
   {
    "country": "US",
@@ -195,79 +195,79 @@
   },
   {
    "country": "ZA",
-   "score": 4.76,
+   "score": 4.79,
    "reviews": 185
   }
  ],
  "layers": {
   "written": {
-   "n": 24450,
-   "mean": 3.609,
+   "n": 24499,
+   "mean": 3.61,
    "by_star": [
-    6379,
-    1169,
-    1090,
-    2799,
-    13013
+    6391,
+    1171,
+    1091,
+    2803,
+    13043
    ]
   },
   "silent": {
-   "n": 91561,
-   "mean": 4.907
+   "n": 91813,
+   "mean": 4.91
   },
   "text_rate_by_star": [
-   0.859,
+   0.864,
    1.0,
-   0.908,
-   0.403,
+   0.941,
+   0.408,
    0.131
   ],
   "peer_level": {
-   "peer_one_share": 0.0379,
-   "one_star_to_remove": 3158,
-   "score_at_peer_level": 4.742
+   "peer_one_share": 0.0375,
+   "one_star_to_remove": 3168,
+   "score_at_peer_level": 4.746
   },
   "median_chars_by_star_12m": [
-   58,
-   78,
-   62,
-   20,
+   57,
+   81,
+   63,
+   18,
    11
   ],
   "five_star_three_words_or_less_12m": 0.723
  },
  "windows": {
   "last_12m": {
-   "n": 2770,
-   "mean": 3.84,
-   "one_share": 0.24,
-   "low_share": 0.295,
-   "five_share": 0.646
+   "n": 2783,
+   "mean": 3.845,
+   "one_share": 0.239,
+   "low_share": 0.294,
+   "five_share": 0.648
   },
   "prev_12m": {
-   "n": 3001,
-   "mean": 3.677,
+   "n": 2994,
+   "mean": 3.674,
    "one_share": 0.266,
-   "low_share": 0.332,
-   "five_share": 0.575
+   "low_share": 0.333,
+   "five_share": 0.574
   },
   "last_90d": {
-   "n": 691,
-   "mean": 3.802,
-   "one_share": 0.258,
-   "low_share": 0.31,
-   "five_share": 0.654
+   "n": 693,
+   "mean": 3.834,
+   "one_share": 0.251,
+   "low_share": 0.297,
+   "five_share": 0.662
   },
   "last_30d": {
-   "n": 216,
-   "mean": 3.87,
-   "one_share": 0.241,
-   "low_share": 0.292,
-   "five_share": 0.676
+   "n": 208,
+   "mean": 3.88,
+   "one_share": 0.231,
+   "low_share": 0.288,
+   "five_share": 0.668
   },
   "all_time": {
-   "n": 24450,
-   "mean": 3.609,
+   "n": 24499,
+   "mean": 3.61,
    "one_share": 0.261,
    "low_share": 0.353,
    "five_share": 0.532
@@ -798,10 +798,10 @@
   },
   {
    "month": "2026-11",
-   "n": 4,
-   "mean": 3.0,
-   "one_share": 0.5,
-   "low_n": 2,
+   "n": 55,
+   "mean": 3.764,
+   "one_share": 0.255,
+   "low_n": 17,
    "reply_rate": 0.0,
    "low_reply_rate": 0.0
   }
@@ -837,14 +837,14 @@
   },
   {
    "year": 2018,
-   "n": 2013,
-   "mean": 3.593,
-   "one_share": 0.241,
+   "n": 2012,
+   "mean": 3.592,
+   "one_share": 0.242,
    "reply_rate": 0.368
   },
   {
    "year": 2019,
-   "n": 6050,
+   "n": 6049,
    "mean": 3.829,
    "one_share": 0.203,
    "reply_rate": 0.226
@@ -893,8 +893,8 @@
   },
   {
    "year": 2026,
-   "n": 2421,
-   "mean": 3.853,
+   "n": 2472,
+   "mean": 3.852,
    "one_share": 0.24,
    "reply_rate": 0.004
   }
@@ -905,9 +905,9 @@
    {
     "version": "12.6",
     "first_seen": "2025-10-14",
-    "n": 120,
-    "mean": 3.708,
-    "one_share": 0.258,
+    "n": 87,
+    "mean": 3.885,
+    "one_share": 0.218,
     "flag": false
    },
    {
@@ -1113,17 +1113,25 @@
    {
     "version": "12.19.0",
     "first_seen": "2026-09-21",
-    "n": 122,
-    "mean": 3.77,
-    "one_share": 0.279,
+    "n": 123,
+    "mean": 3.78,
+    "one_share": 0.276,
     "flag": false
    },
    {
     "version": "12.20.0",
     "first_seen": "2026-10-07",
-    "n": 99,
-    "mean": 3.859,
-    "one_share": 0.232,
+    "n": 107,
+    "mean": 3.897,
+    "one_share": 0.224,
+    "flag": false
+   },
+   {
+    "version": "12.21.0",
+    "first_seen": "2026-10-24",
+    "n": 42,
+    "mean": 3.857,
+    "one_share": 0.214,
     "flag": false
    }
   ],
@@ -1134,20 +1142,20 @@
  },
  "low_star": {
   "last_12m": {
-   "n": 816,
-   "read_share": 0.95
+   "n": 817,
+   "read_share": 0.931
   },
   "last_90d": {
-   "n": 214,
-   "read_share": 0.808
+   "n": 206,
+   "read_share": 0.728
   },
   "last_30d": {
-   "n": 63,
-   "read_share": 0.349
+   "n": 60,
+   "read_share": 0.067
   },
   "prev_12m": {
-   "n": 997,
-   "read_share": 0.869
+   "n": 996,
+   "read_share": 0.884
   },
   "labelled": {
    "n": 1641,
@@ -1162,19 +1170,19 @@
    "label": "Generic verdict, no detail (\"worst app\")",
    "owner": "No detail given",
    "last_12m": {
-    "n": 150,
-    "share": 0.184
+    "n": 151,
+    "share": 0.185
    },
    "last_90d": {
-    "n": 29,
+    "n": 28,
     "share": 0.136
    },
    "last_30d": {
-    "n": 4,
-    "share": 0.063
+    "n": 6,
+    "share": 0.1
    },
    "prev_12m": {
-    "n": 138,
+    "n": 137,
     "share": 0.138
    },
    "labelled": {
@@ -1194,20 +1202,20 @@
    "label": "Login, OTP or being logged out",
    "owner": "App engineering",
    "last_12m": {
-    "n": 92,
-    "share": 0.113
+    "n": 90,
+    "share": 0.11
    },
    "last_90d": {
-    "n": 21,
-    "share": 0.098
+    "n": 18,
+    "share": 0.087
    },
    "last_30d": {
-    "n": 8,
-    "share": 0.127
+    "n": 5,
+    "share": 0.083
    },
    "prev_12m": {
-    "n": 175,
-    "share": 0.176
+    "n": 177,
+    "share": 0.178
    },
    "labelled": {
     "n": 253,
@@ -1226,20 +1234,20 @@
    "label": "Booking, schedule, roster or cancellation blocked",
    "owner": "App engineering",
    "last_12m": {
-    "n": 78,
-    "share": 0.096
+    "n": 76,
+    "share": 0.093
    },
    "last_90d": {
-    "n": 19,
-    "share": 0.089
+    "n": 17,
+    "share": 0.083
    },
    "last_30d": {
-    "n": 8,
-    "share": 0.127
+    "n": 6,
+    "share": 0.1
    },
    "prev_12m": {
-    "n": 82,
-    "share": 0.082
+    "n": 83,
+    "share": 0.083
    },
    "labelled": {
     "n": 141,
@@ -1259,19 +1267,19 @@
    "owner": "App engineering",
    "last_12m": {
     "n": 69,
-    "share": 0.085
+    "share": 0.084
    },
    "last_90d": {
     "n": 20,
-    "share": 0.093
+    "share": 0.097
    },
    "last_30d": {
     "n": 8,
-    "share": 0.127
+    "share": 0.133
    },
    "prev_12m": {
-    "n": 105,
-    "share": 0.105
+    "n": 104,
+    "share": 0.104
    },
    "labelled": {
     "n": 150,
@@ -1294,12 +1302,12 @@
     "share": 0.081
    },
    "last_90d": {
-    "n": 20,
-    "share": 0.093
+    "n": 21,
+    "share": 0.102
    },
    "last_30d": {
     "n": 7,
-    "share": 0.111
+    "share": 0.117
    },
    "prev_12m": {
     "n": 66,
@@ -1322,20 +1330,20 @@
    "label": "Confusing or hard-to-use interface",
    "owner": "Product decisions",
    "last_12m": {
-    "n": 54,
-    "share": 0.066
+    "n": 58,
+    "share": 0.071
    },
    "last_90d": {
-    "n": 9,
-    "share": 0.042
+    "n": 11,
+    "share": 0.053
    },
    "last_30d": {
-    "n": 2,
-    "share": 0.032
+    "n": 5,
+    "share": 0.083
    },
    "prev_12m": {
-    "n": 66,
-    "share": 0.066
+    "n": 63,
+    "share": 0.063
    },
    "labelled": {
     "n": 105,
@@ -1358,16 +1366,16 @@
     "share": 0.06
    },
    "last_90d": {
-    "n": 15,
-    "share": 0.07
+    "n": 14,
+    "share": 0.068
    },
    "last_30d": {
-    "n": 2,
-    "share": 0.032
+    "n": 3,
+    "share": 0.05
    },
    "prev_12m": {
-    "n": 58,
-    "share": 0.058
+    "n": 56,
+    "share": 0.056
    },
    "labelled": {
     "n": 96,
@@ -1391,15 +1399,15 @@
    },
    "last_90d": {
     "n": 13,
-    "share": 0.061
+    "share": 0.063
    },
    "last_30d": {
-    "n": 2,
-    "share": 0.032
+    "n": 4,
+    "share": 0.067
    },
    "prev_12m": {
-    "n": 40,
-    "share": 0.04
+    "n": 42,
+    "share": 0.042
    },
    "labelled": {
     "n": 83,
@@ -1423,15 +1431,15 @@
    },
    "last_90d": {
     "n": 10,
-    "share": 0.047
+    "share": 0.049
    },
    "last_30d": {
-    "n": 1,
-    "share": 0.016
+    "n": 2,
+    "share": 0.033
    },
    "prev_12m": {
-    "n": 68,
-    "share": 0.068
+    "n": 69,
+    "share": 0.069
    },
    "labelled": {
     "n": 108,
@@ -1454,16 +1462,16 @@
     "share": 0.056
    },
    "last_90d": {
-    "n": 9,
-    "share": 0.042
+    "n": 8,
+    "share": 0.039
    },
    "last_30d": {
-    "n": 3,
-    "share": 0.048
+    "n": 2,
+    "share": 0.033
    },
    "prev_12m": {
-    "n": 107,
-    "share": 0.107
+    "n": 106,
+    "share": 0.106
    },
    "labelled": {
     "n": 128,
@@ -1482,16 +1490,16 @@
    "label": "App crashes, freezes or will not open",
    "owner": "App engineering",
    "last_12m": {
-    "n": 42,
-    "share": 0.051
+    "n": 43,
+    "share": 0.053
    },
    "last_90d": {
-    "n": 23,
+    "n": 22,
     "share": 0.107
    },
    "last_30d": {
-    "n": 8,
-    "share": 0.127
+    "n": 6,
+    "share": 0.1
    },
    "prev_12m": {
     "n": 53,
@@ -1514,20 +1522,20 @@
    "label": "Service / vendor / employer transport policy in general",
    "owner": "Ride operations",
    "last_12m": {
-    "n": 37,
-    "share": 0.045
+    "n": 39,
+    "share": 0.048
    },
    "last_90d": {
-    "n": 14,
-    "share": 0.065
+    "n": 16,
+    "share": 0.078
    },
    "last_30d": {
-    "n": 7,
-    "share": 0.111
+    "n": 9,
+    "share": 0.15
    },
    "prev_12m": {
-    "n": 35,
-    "share": 0.035
+    "n": 34,
+    "share": 0.034
    },
    "labelled": {
     "n": 59,
@@ -1542,52 +1550,20 @@
    ]
   },
   {
-   "key": "trip_info",
-   "label": "Trip details hidden: cab number, co-riders, pickup time, history",
-   "owner": "Product decisions",
-   "last_12m": {
-    "n": 30,
-    "share": 0.037
-   },
-   "last_90d": {
-    "n": 4,
-    "share": 0.019
-   },
-   "last_30d": {
-    "n": 2,
-    "share": 0.032
-   },
-   "prev_12m": {
-    "n": 27,
-    "share": 0.027
-   },
-   "labelled": {
-    "n": 55,
-    "share": 0.034
-   },
-   "excerpts": [
-    {
-     "text": "... drop. the app is not showing pickup timing as well now. only via msg we ...",
-     "date": "2026-02-04",
-     "stars": 2
-    }
-   ]
-  },
-  {
    "key": "update_regression",
    "label": "\"The new update / new UI made it worse\"",
    "owner": "Product decisions",
    "last_12m": {
     "n": 29,
-    "share": 0.036
+    "share": 0.035
    },
    "last_90d": {
     "n": 9,
-    "share": 0.042
+    "share": 0.044
    },
    "last_30d": {
-    "n": 7,
-    "share": 0.111
+    "n": 2,
+    "share": 0.033
    },
    "prev_12m": {
     "n": 56,
@@ -1606,33 +1582,33 @@
    ]
   },
   {
-   "key": "install_integrity",
-   "label": "\"Not installed from Play Store\" lock-out, forced reinstall",
-   "owner": "App engineering",
+   "key": "trip_info",
+   "label": "Trip details hidden: cab number, co-riders, pickup time, history",
+   "owner": "Product decisions",
    "last_12m": {
-    "n": 24,
-    "share": 0.029
+    "n": 28,
+    "share": 0.034
    },
    "last_90d": {
-    "n": 13,
-    "share": 0.061
+    "n": 3,
+    "share": 0.015
    },
    "last_30d": {
     "n": 3,
-    "share": 0.048
+    "share": 0.05
    },
    "prev_12m": {
-    "n": 42,
-    "share": 0.042
+    "n": 30,
+    "share": 0.03
    },
    "labelled": {
-    "n": 64,
-    "share": 0.039
+    "n": 55,
+    "share": 0.034
    },
    "excerpts": [
     {
-     "text": "... open as it is not downloaded from playstore. in last 3 weeks I uninstall an ...",
-     "date": "2026-08-02",
+     "text": "... drop. the app is not showing pickup timing as well now. only via msg we ...",
+     "date": "2026-02-04",
      "stars": 2
     }
    ]
@@ -1642,16 +1618,16 @@
    "label": "Calling or chatting with driver / co-riders fails",
    "owner": "App engineering",
    "last_12m": {
-    "n": 24,
-    "share": 0.029
+    "n": 26,
+    "share": 0.032
    },
    "last_90d": {
-    "n": 4,
-    "share": 0.019
+    "n": 6,
+    "share": 0.029
    },
    "last_30d": {
-    "n": 1,
-    "share": 0.016
+    "n": 2,
+    "share": 0.033
    },
    "prev_12m": {
     "n": 38,
@@ -1670,6 +1646,38 @@
    ]
   },
   {
+   "key": "install_integrity",
+   "label": "\"Not installed from Play Store\" lock-out, forced reinstall",
+   "owner": "App engineering",
+   "last_12m": {
+    "n": 25,
+    "share": 0.031
+   },
+   "last_90d": {
+    "n": 11,
+    "share": 0.053
+   },
+   "last_30d": {
+    "n": 4,
+    "share": 0.067
+   },
+   "prev_12m": {
+    "n": 42,
+    "share": 0.042
+   },
+   "labelled": {
+    "n": 64,
+    "share": 0.039
+   },
+   "excerpts": [
+    {
+     "text": "... open as it is not downloaded from playstore. in last 3 weeks I uninstall an ...",
+     "date": "2026-08-02",
+     "stars": 2
+    }
+   ]
+  },
+  {
    "key": "notifications",
    "label": "Notification / alert spam, ads, or missing alerts",
    "owner": "Product decisions",
@@ -1679,11 +1687,11 @@
    },
    "last_90d": {
     "n": 8,
-    "share": 0.037
+    "share": 0.039
    },
    "last_30d": {
-    "n": 2,
-    "share": 0.032
+    "n": 1,
+    "share": 0.017
    },
    "prev_12m": {
     "n": 31,
@@ -1706,16 +1714,16 @@
    "label": "Driver behaviour, vehicle condition, safety",
    "owner": "Ride operations",
    "last_12m": {
-    "n": 20,
-    "share": 0.025
+    "n": 21,
+    "share": 0.026
    },
    "last_90d": {
     "n": 7,
-    "share": 0.033
+    "share": 0.034
    },
    "last_30d": {
-    "n": 1,
-    "share": 0.016
+    "n": 2,
+    "share": 0.033
    },
    "prev_12m": {
     "n": 25,
@@ -1743,15 +1751,15 @@
    },
    "last_90d": {
     "n": 6,
-    "share": 0.028
+    "share": 0.029
    },
    "last_30d": {
     "n": 1,
-    "share": 0.016
+    "share": 0.017
    },
    "prev_12m": {
-    "n": 37,
-    "share": 0.037
+    "n": 36,
+    "share": 0.036
    },
    "labelled": {
     "n": 49,
@@ -1774,12 +1782,12 @@
     "share": 0.021
    },
    "last_90d": {
-    "n": 5,
-    "share": 0.023
+    "n": 4,
+    "share": 0.019
    },
    "last_30d": {
-    "n": 2,
-    "share": 0.032
+    "n": 1,
+    "share": 0.017
    },
    "prev_12m": {
     "n": 21,
@@ -1807,11 +1815,11 @@
    },
    "last_90d": {
     "n": 5,
-    "share": 0.023
+    "share": 0.024
    },
    "last_30d": {
-    "n": 2,
-    "share": 0.032
+    "n": 1,
+    "share": 0.017
    },
    "prev_12m": {
     "n": 13,
@@ -1839,11 +1847,11 @@
    },
    "last_90d": {
     "n": 2,
-    "share": 0.009
+    "share": 0.01
    },
    "last_30d": {
     "n": 1,
-    "share": 0.016
+    "share": 0.017
    },
    "prev_12m": {
     "n": 21,
@@ -1871,15 +1879,15 @@
    },
    "last_90d": {
     "n": 6,
-    "share": 0.028
+    "share": 0.029
    },
    "last_30d": {
     "n": 5,
-    "share": 0.079
+    "share": 0.083
    },
    "prev_12m": {
-    "n": 19,
-    "share": 0.019
+    "n": 18,
+    "share": 0.018
    },
    "labelled": {
     "n": 12,
@@ -1894,46 +1902,20 @@
    ]
   },
   {
-   "key": "positive_text",
-   "label": "Praise written under a low star (mis-tap or sarcasm)",
-   "owner": "No detail given",
+   "key": "workplace_modules",
+   "label": "Non-commute modules: parking, desk, meal, metro",
+   "owner": "Product decisions",
    "last_12m": {
     "n": 4,
     "share": 0.005
    },
    "last_90d": {
-    "n": 3,
-    "share": 0.014
-   },
-   "last_30d": {
-    "n": 1,
-    "share": 0.016
-   },
-   "prev_12m": {
-    "n": 12,
-    "share": 0.012
-   },
-   "labelled": {
-    "n": 15,
-    "share": 0.009
-   },
-   "excerpts": []
-  },
-  {
-   "key": "workplace_modules",
-   "label": "Non-commute modules: parking, desk, meal, metro",
-   "owner": "Product decisions",
-   "last_12m": {
-    "n": 3,
-    "share": 0.004
-   },
-   "last_90d": {
-    "n": 3,
-    "share": 0.014
+    "n": 4,
+    "share": 0.019
    },
    "last_30d": {
     "n": 2,
-    "share": 0.032
+    "share": 0.033
    },
    "prev_12m": {
     "n": 7,
@@ -1950,44 +1932,70 @@
      "stars": 3
     }
    ]
+  },
+  {
+   "key": "positive_text",
+   "label": "Praise written under a low star (mis-tap or sarcasm)",
+   "owner": "No detail given",
+   "last_12m": {
+    "n": 4,
+    "share": 0.005
+   },
+   "last_90d": {
+    "n": 3,
+    "share": 0.015
+   },
+   "last_30d": {
+    "n": 0,
+    "share": 0.0
+   },
+   "prev_12m": {
+    "n": 12,
+    "share": 0.012
+   },
+   "labelled": {
+    "n": 15,
+    "share": 0.009
+   },
+   "excerpts": []
   }
  ],
  "owners": {
   "last_12m": {
-   "n": 816,
-   "gives_reason": 0.798,
-   "app_side": 0.773,
-   "ride_only": 0.227,
-   "engineering": 0.591,
-   "product": 0.264,
-   "operations": 0.287
+   "n": 817,
+   "gives_reason": 0.797,
+   "app_side": 0.768,
+   "ride_only": 0.232,
+   "engineering": 0.588,
+   "product": 0.266,
+   "operations": 0.293
   },
   "last_90d": {
-   "n": 214,
-   "gives_reason": 0.822,
-   "app_side": 0.75,
-   "ride_only": 0.25,
-   "engineering": 0.608,
-   "product": 0.256,
-   "operations": 0.335
+   "n": 206,
+   "gives_reason": 0.82,
+   "app_side": 0.74,
+   "ride_only": 0.26,
+   "engineering": 0.592,
+   "product": 0.26,
+   "operations": 0.361
   },
   "last_30d": {
-   "n": 63,
-   "gives_reason": 0.841,
-   "app_side": 0.774,
-   "ride_only": 0.226,
-   "engineering": 0.623,
-   "product": 0.321,
-   "operations": 0.321
+   "n": 60,
+   "gives_reason": 0.817,
+   "app_side": 0.673,
+   "ride_only": 0.327,
+   "engineering": 0.571,
+   "product": 0.265,
+   "operations": 0.449
   },
   "prev_12m": {
-   "n": 997,
-   "gives_reason": 0.83,
-   "app_side": 0.845,
-   "ride_only": 0.155,
-   "engineering": 0.68,
-   "product": 0.271,
-   "operations": 0.222
+   "n": 996,
+   "gives_reason": 0.832,
+   "app_side": 0.846,
+   "ride_only": 0.154,
+   "engineering": 0.682,
+   "product": 0.269,
+   "operations": 0.22
   },
   "labelled": {
    "n": 1641,
@@ -2013,16 +2021,16 @@
     "share": 0.235
    },
    "last_90d": {
-    "n": 60,
-    "share": 0.28
+    "n": 54,
+    "share": 0.262
    },
    "last_30d": {
-    "n": 18,
-    "share": 0.286
+    "n": 13,
+    "share": 0.217
    },
    "prev_12m": {
-    "n": 331,
-    "share": 0.332
+    "n": 332,
+    "share": 0.333
    },
    "labelled": {
     "n": 477,
@@ -2038,20 +2046,20 @@
     "boarding_checkin"
    ],
    "last_12m": {
-    "n": 131,
-    "share": 0.161
+    "n": 130,
+    "share": 0.159
    },
    "last_90d": {
     "n": 30,
-    "share": 0.14
+    "share": 0.146
    },
    "last_30d": {
-    "n": 12,
-    "share": 0.19
+    "n": 13,
+    "share": 0.217
    },
    "prev_12m": {
-    "n": 176,
-    "share": 0.177
+    "n": 178,
+    "share": 0.179
    },
    "labelled": {
     "n": 275,
@@ -2064,20 +2072,20 @@
     "booking_schedule"
    ],
    "last_12m": {
-    "n": 78,
-    "share": 0.096
+    "n": 76,
+    "share": 0.093
    },
    "last_90d": {
-    "n": 19,
-    "share": 0.089
+    "n": 17,
+    "share": 0.083
    },
    "last_30d": {
-    "n": 8,
-    "share": 0.127
+    "n": 6,
+    "share": 0.1
    },
    "prev_12m": {
-    "n": 82,
-    "share": 0.082
+    "n": 83,
+    "share": 0.083
    },
    "labelled": {
     "n": 141,
@@ -2091,20 +2099,20 @@
     "ui_ux"
    ],
    "last_12m": {
-    "n": 76,
-    "share": 0.093
+    "n": 80,
+    "share": 0.098
    },
    "last_90d": {
-    "n": 17,
-    "share": 0.079
+    "n": 19,
+    "share": 0.092
    },
    "last_30d": {
-    "n": 8,
-    "share": 0.127
+    "n": 7,
+    "share": 0.117
    },
    "prev_12m": {
-    "n": 107,
-    "share": 0.107
+    "n": 104,
+    "share": 0.104
    },
    "labelled": {
     "n": 161,
@@ -2124,16 +2132,16 @@
     "share": 0.086
    },
    "last_90d": {
-    "n": 22,
-    "share": 0.103
+    "n": 21,
+    "share": 0.102
    },
    "last_30d": {
-    "n": 6,
-    "share": 0.095
+    "n": 4,
+    "share": 0.067
    },
    "prev_12m": {
-    "n": 100,
-    "share": 0.1
+    "n": 99,
+    "share": 0.099
    },
    "labelled": {
     "n": 156,
@@ -2151,15 +2159,15 @@
    },
    "last_90d": {
     "n": 10,
-    "share": 0.047
+    "share": 0.049
    },
    "last_30d": {
-    "n": 1,
-    "share": 0.016
+    "n": 2,
+    "share": 0.033
    },
    "prev_12m": {
-    "n": 68,
-    "share": 0.068
+    "n": 69,
+    "share": 0.069
    },
    "labelled": {
     "n": 108,
@@ -2176,20 +2184,20 @@
     "service_vendor"
    ],
    "last_12m": {
-    "n": 187,
-    "share": 0.229
+    "n": 191,
+    "share": 0.234
    },
    "last_90d": {
-    "n": 59,
-    "share": 0.276
+    "n": 61,
+    "share": 0.296
    },
    "last_30d": {
-    "n": 17,
-    "share": 0.27
+    "n": 22,
+    "share": 0.367
    },
    "prev_12m": {
-    "n": 184,
-    "share": 0.185
+    "n": 182,
+    "share": 0.183
    },
    "labelled": {
     "n": 332,
@@ -2199,44 +2207,44 @@
  ],
  "action_counts": {
   "last_12m": {
-   "install_integrity+launch_crash": 62,
+   "install_integrity+launch_crash": 64,
    "forced_rating+trip_feedback": 32,
-   "login_otp": 92,
+   "login_otp": 90,
    "app_unstable+update_regression": 75,
-   "cab_late_noshow+driver_vehicle+routing_pickup+service_vendor+support_channel": 187,
-   "contact_driver+tracking_eta": 92,
-   "booking_schedule+trip_info+ui_ux": 152,
+   "cab_late_noshow+driver_vehicle+routing_pickup+service_vendor+support_channel": 191,
+   "contact_driver+tracking_eta": 93,
+   "booking_schedule+trip_info+ui_ux": 151,
    "notifications+performance+permissions_privacy": 83
   },
   "last_90d": {
-   "install_integrity+launch_crash": 33,
+   "install_integrity+launch_crash": 30,
    "forced_rating+trip_feedback": 11,
-   "login_otp": 21,
-   "app_unstable+update_regression": 18,
-   "cab_late_noshow+driver_vehicle+routing_pickup+service_vendor+support_channel": 59,
-   "contact_driver+tracking_eta": 24,
-   "booking_schedule+trip_info+ui_ux": 30,
+   "login_otp": 18,
+   "app_unstable+update_regression": 17,
+   "cab_late_noshow+driver_vehicle+routing_pickup+service_vendor+support_channel": 61,
+   "contact_driver+tracking_eta": 25,
+   "booking_schedule+trip_info+ui_ux": 29,
    "notifications+performance+permissions_privacy": 20
   },
   "last_30d": {
-   "install_integrity+launch_crash": 9,
-   "forced_rating+trip_feedback": 3,
-   "login_otp": 8,
-   "app_unstable+update_regression": 10,
-   "cab_late_noshow+driver_vehicle+routing_pickup+service_vendor+support_channel": 17,
+   "install_integrity+launch_crash": 8,
+   "forced_rating+trip_feedback": 2,
+   "login_otp": 5,
+   "app_unstable+update_regression": 4,
+   "cab_late_noshow+driver_vehicle+routing_pickup+service_vendor+support_channel": 22,
    "contact_driver+tracking_eta": 9,
-   "booking_schedule+trip_info+ui_ux": 11,
+   "booking_schedule+trip_info+ui_ux": 12,
    "notifications+performance+permissions_privacy": 4
   },
   "prev_12m": {
    "install_integrity+launch_crash": 90,
-   "forced_rating+trip_feedback": 49,
-   "login_otp": 175,
-   "app_unstable+update_regression": 158,
-   "cab_late_noshow+driver_vehicle+routing_pickup+service_vendor+support_channel": 184,
-   "contact_driver+tracking_eta": 135,
-   "booking_schedule+trip_info+ui_ux": 158,
-   "notifications+performance+permissions_privacy": 117
+   "forced_rating+trip_feedback": 48,
+   "login_otp": 177,
+   "app_unstable+update_regression": 157,
+   "cab_late_noshow+driver_vehicle+routing_pickup+service_vendor+support_channel": 182,
+   "contact_driver+tracking_eta": 134,
+   "booking_schedule+trip_info+ui_ux": 159,
+   "notifications+performance+permissions_privacy": 118
   },
   "labelled": {
    "install_integrity+launch_crash": 141,
@@ -2252,27 +2260,27 @@
  "impact": [
   {
    "scenario": "This week",
-   "low_star_avoided_per_year": 64,
-   "of": 816,
-   "one_star_cut": 0.067,
-   "one_star_share": 0.0601,
-   "score": 4.656
+   "low_star_avoided_per_year": 66,
+   "of": 817,
+   "one_star_cut": 0.07,
+   "one_star_share": 0.0595,
+   "score": 4.66
   },
   {
    "scenario": "Plus next 30 days",
    "low_star_avoided_per_year": 239,
-   "of": 816,
-   "one_star_cut": 0.291,
-   "one_star_share": 0.0464,
-   "score": 4.709
+   "of": 817,
+   "one_star_cut": 0.293,
+   "one_star_share": 0.0459,
+   "score": 4.713
   },
   {
    "scenario": "Whole plan",
    "low_star_avoided_per_year": 342,
-   "of": 816,
-   "one_star_cut": 0.408,
-   "one_star_share": 0.039,
-   "score": 4.738
+   "of": 817,
+   "one_star_cut": 0.407,
+   "one_star_share": 0.0388,
+   "score": 4.741
   }
  ],
  "plan": [
@@ -2299,9 +2307,9 @@
    "done_when": "No new review in this theme for 30 days, and crash-free users at or above 99.5% on the newest Android version.",
    "evidence": {
     "window": "last_90d",
-    "n": 33,
-    "of": 214,
-    "share": 0.154
+    "n": 30,
+    "of": 206,
+    "share": 0.146
    }
   },
   {
@@ -2324,7 +2332,7 @@
    "evidence": {
     "window": "last_12m",
     "n": null,
-    "of": 816,
+    "of": 817,
     "share": null
    }
   },
@@ -2350,7 +2358,7 @@
    "evidence": {
     "window": "last_12m",
     "n": 32,
-    "of": 816,
+    "of": 817,
     "share": 0.039
    }
   },
@@ -2406,7 +2414,7 @@
    "evidence": {
     "window": "last_12m",
     "n": 75,
-    "of": 816,
+    "of": 817,
     "share": 0.092
    }
   },
@@ -2436,9 +2444,9 @@
    "done_when": "Ride-only complaints fall below 12% of low-star reviews; median first response on a trip issue under 30 minutes.",
    "evidence": {
     "window": "last_12m",
-    "n": 187,
-    "of": 816,
-    "share": 0.229
+    "n": 191,
+    "of": 817,
+    "share": 0.234
    }
   },
   {
@@ -2465,9 +2473,9 @@
    "done_when": "Tracking under 5% of low-star reviews; ETA within 5 minutes for 80% of pickups.",
    "evidence": {
     "window": "last_12m",
-    "n": 92,
-    "of": 816,
-    "share": 0.113
+    "n": 93,
+    "of": 817,
+    "share": 0.114
    }
   },
   {
@@ -2493,9 +2501,9 @@
    "done_when": "Redesign and usability under 5% of low-star reviews.",
    "evidence": {
     "window": "last_12m",
-    "n": 152,
-    "of": 816,
-    "share": 0.186
+    "n": 151,
+    "of": 817,
+    "share": 0.185
    }
   },
   {
@@ -2522,7 +2530,7 @@
    "evidence": {
     "window": "last_12m",
     "n": 83,
-    "of": 816,
+    "of": 817,
     "share": 0.102
    }
   },
@@ -2545,7 +2553,7 @@
    "evidence": {
     "window": "last_12m",
     "n": null,
-    "of": 816,
+    "of": 817,
     "share": null
    }
   }
@@ -2585,7 +2593,7 @@
    182,
    230,
    229,
-   66
+   81
   ],
   "read": [
    false,
@@ -2622,7 +2630,7 @@
     0.22,
     0.217,
     0.258,
-    0.273
+    0.247
    ],
    "Can't find or reach my cab": [
     0.139,
@@ -2640,7 +2648,7 @@
     0.154,
     0.165,
     0.127,
-    0.197
+    0.21
    ],
    "Booking and schedule": [
     0.082,
@@ -2658,7 +2666,7 @@
     0.077,
     0.083,
     0.092,
-    0.121
+    0.099
    ],
    "Redesign and usability": [
     0.077,
@@ -2676,7 +2684,7 @@
     0.099,
     0.096,
     0.096,
-    0.121
+    0.148
    ],
    "Forced asks": [
     0.046,
@@ -2694,7 +2702,7 @@
     0.088,
     0.074,
     0.1,
-    0.091
+    0.074
    ],
    "Slow or heavy": [
     0.098,
@@ -2712,7 +2720,7 @@
     0.055,
     0.074,
     0.057,
-    0.015
+    0.025
    ],
    "The ride itself": [
     0.155,
@@ -2730,7 +2738,7 @@
     0.203,
     0.257,
     0.218,
-    0.288
+    0.321
    ]
   }
  },
@@ -2783,7 +2791,7 @@
    86,
    71,
    64,
-   2
+   17
   ],
   "series": {
    "login_otp": [
@@ -2834,7 +2842,7 @@
     8,
     5,
     3,
-    0
+    1
    ],
    "launch_crash": [
     10,
@@ -2859,7 +2867,7 @@
     7,
     8,
     8,
-    0
+    1
    ],
    "update_regression": [
     3,
@@ -2928,12 +2936,12 @@
  ],
  "replies": {
   "last_12m": {
-   "reviews": 2770,
-   "replied": 43,
-   "low_star": 816,
-   "low_star_unanswered": 800,
-   "low_reply_rate": 0.02,
-   "stale": 20
+   "reviews": 2783,
+   "replied": 42,
+   "low_star": 817,
+   "low_star_unanswered": 802,
+   "low_reply_rate": 0.018,
+   "stale": 19
   },
   "last_reply": "2026-08-18",
   "written_by_year": {
@@ -2956,30 +2964,30 @@
    "reply_rate": 0.941,
    "median_hours": 14.9
   },
-  "unanswered_7d": 13
+  "unanswered_7d": 17
  },
  "happy_but": {
-  "n": 291,
+  "n": 289,
   "themes": [
    [
     "Live tracking, cab location or ETA wrong",
-    59
+    58
    ],
    [
     "Confusing or hard-to-use interface",
-    52
+    51
    ],
    [
     "Driver behaviour, vehicle condition, safety",
     20
    ],
    [
-    "Route, clubbing, pickup time or pickup point",
-    14
+    "\"Not working\", errors, bugs (no specifics)",
+    13
    ],
    [
-    "Calling or chatting with driver / co-riders fails",
-    12
+    "Route, clubbing, pickup time or pickup point",
+    13
    ],
    [
     "Booking, schedule, roster or cancellation blocked",
@@ -2990,8 +2998,8 @@
     12
    ],
    [
-    "\"Not working\", errors, bugs (no specifics)",
-    12
+    "Calling or chatting with driver / co-riders fails",
+    11
    ]
   ]
  },
@@ -3000,7 +3008,7 @@
   "rows": [
    [
     "Chat or message the driver",
-    22
+    23
    ],
    [
     "Dark mode",
@@ -3008,7 +3016,7 @@
    ],
    [
     "See co-riders and pickup order",
-    16
+    17
    ],
    [
     "Stop the map zooming out",
@@ -3028,18 +3036,18 @@
   {
    "app_id": "com.moveinsync.driver.lite",
    "name": "MoveInSync Partner - Lite (driver)",
-   "score": 4.2451,
-   "ratings": 712,
-   "one_share": 0.1273,
+   "score": 4.28,
+   "ratings": 717,
+   "one_share": 0.1094,
    "written": 109,
    "written_since_2025": 42
   },
   {
    "app_id": "com.moveinsync.driver.dco",
    "name": "MoveInSync - Driver Partner (onboarding)",
-   "score": 3.7241,
-   "ratings": 58,
-   "one_share": 0.2586,
+   "score": 3.7667,
+   "ratings": 60,
+   "one_share": 0.25,
    "written": 8,
    "written_since_2025": 8
   },
@@ -3199,22 +3207,17 @@
   {
    "level": "critical",
    "owner": "App engineering",
-   "text": "App crashes, freezes or will not open: 8 low-star reviews in the last 30 days, about 3 expected from the year before."
+   "text": "App crashes, freezes or will not open: 6 low-star reviews in the last 30 days, about 3 expected from the year before."
   },
   {
    "level": "critical",
    "owner": "Ride operations",
-   "text": "Service / vendor / employer transport policy in general: 7 low-star reviews in the last 30 days, about 3 expected from the year before."
-  },
-  {
-   "level": "critical",
-   "owner": "Product decisions",
-   "text": "\"The new update / new UI made it worse\": 7 low-star reviews in the last 30 days, about 2 expected from the year before."
+   "text": "Service / vendor / employer transport policy in general: 9 low-star reviews in the last 30 days, about 2 expected from the year before."
   },
   {
    "level": "action",
    "owner": "Support lead",
-   "text": "13 low-star reviews from the last 7 days have no reply (target: all answered within 24 hours)."
+   "text": "17 low-star reviews from the last 7 days have no reply (target: all answered within 24 hours)."
   }
  ]
 }

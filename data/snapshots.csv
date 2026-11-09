@@ -64,3 +64,16 @@ date,app_id,country,title,score,ratings,reviews,h1,h2,h3,h4,h5,installs,version
 2026-11-02,com.ubercab,IN,"Uber - Bike, Auto & Car Rides",4.7288284,20308080,992594,741581,156404,338968,1393467,17677644,1182749796,
 2026-11-02,field.moveinsync.ets,IN,MoveInSync - Field app,4.0833335,24,8,5,0,1,0,18,7035,1.0.93
 2026-11-02,in.mtap.iincube.safetrax.commuter,IN,Safetrax Commuter,4.714699,24213,1646,949,159,319,1988,20792,539556,2.1.74
+2026-11-09,com.moveinsync.driver.dco,IN,MoveInSync - Driver Partner,3.7666667,60,9,15,1,3,5,36,23915,
+2026-11-09,com.moveinsync.driver.lite,IN,Moveinsync Partner - Lite,4.28,717,112,78,28,28,57,522,148316,
+2026-11-09,com.moveinsync.ets,GB,MoveInSync,4.4864864,116005,26,11797,0,0,8847,93393,3267840,12.21.0
+2026-11-09,com.moveinsync.ets,IN,MoveInSync,4.6434503,116005,23799,7395,859,1159,6877,99710,3267840,12.21.0
+2026-11-09,com.moveinsync.ets,PH,MoveInSync,4.5609756,116005,284,9413,2757,855,2757,99935,3267840,12.21.0
+2026-11-09,com.moveinsync.ets,US,MoveInSync,4.32,116005,100,13703,956,2230,14978,83498,3267840,12.21.0
+2026-11-09,com.moveinsync.ets,ZA,MoveInSync,4.79,116005,185,3319,1106,2213,2213,106599,3267840,12.21.0
+2026-11-09,com.olacabs.customer,IN,"Ola: Book Cab, Auto, Bike Taxi",4.612509,3556137,627461,207167,33293,75059,299296,2941317,257707661,7.6.1
+2026-11-09,com.rapido.passenger,IN,"Rapido: Bike-Taxi, Auto & Cabs",4.7245135,5107397,648993,190079,36580,85982,364988,4429763,252638409,8.130.0
+2026-11-09,com.routematic.employee,IN,Routematic,4.3356323,35215,7197,2711,778,2104,5999,23617,1270005,7.0.9
+2026-11-09,com.ubercab,IN,"Uber - Bike, Auto & Car Rides",4.729983,20377756,994105,740552,156087,338568,1394712,17747825,1184957976,
+2026-11-09,field.moveinsync.ets,IN,MoveInSync - Field app,4.0833335,24,8,5,0,1,0,18,7156,1.0.93
+2026-11-09,in.mtap.iincube.safetrax.commuter,IN,Safetrax Commuter,4.7153497,24236,1647,942,159,330,1984,20816,540629,2.1.74
